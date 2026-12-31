@@ -21,6 +21,10 @@ Each colour also gets a dark (disabled) version, e.g. for the off state of toggl
 ![Deploy Cargo Scoop](./docs/cargo_scoop_deploy_blue.png)
 ![Retract Cargo Scoop](./docs/cargo_scoop_retract_amber.png)
 
+## Download
+
+Don't want to render the icons yourself? Ready-to-use icons in all colour variants are available as a ZIP file on the [latest release page](https://github.com/Nugman/EDSDI/releases/latest).
+
 ## Requirements
 
 - Python 3.9 or newer
