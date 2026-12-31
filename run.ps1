@@ -1,0 +1,1 @@
+python .\render_icons.py --template .\Template.svg --csv .\icons.csv --output .\output\

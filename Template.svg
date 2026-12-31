@@ -1,0 +1,235 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   width="125mm"
+   height="125mm"
+   viewBox="0 0 256 256"
+   version="1.1"
+   id="svg9"
+   sodipodi:docname="Inkscape_Icon_Template_3Color_v2.svg"
+   inkscape:version="1.4.4 (dcaf3e7, 2026-05-05)"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns:xlink="http://www.w3.org/1999/xlink"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     id="namedview1"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:document-units="mm"
+     showguides="true"
+     inkscape:zoom="2.47015"
+     inkscape:cx="236.22047"
+     inkscape:cy="236.22047"
+     inkscape:window-width="2560"
+     inkscape:window-height="1369"
+     inkscape:window-x="-8"
+     inkscape:window-y="-8"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="icon" />
+  <defs
+     id="defs5">
+    <!-- Action panel geometry: square top corners, strongly rounded bottom corners. -->
+    <path
+       id="actionPanel"
+       d="M 6,176 H 250 V 207              C 250,234.1 228.1,256 201,256              H 55 C 27.9,256 6,234.1 6,207 Z" />
+    <!--
+      One shared mask for every colour layer.
+      WHITE = colour is shown
+      BLACK = colour is hidden
+      Thus the label and the panel are coloured, while the Action text
+      is cut out and remains black.
+    -->
+    <mask
+       id="colourMask"
+       maskUnits="userSpaceOnUse"
+       x="0"
+       y="0"
+       width="256"
+       height="256">
+      <rect
+         x="0"
+         y="0"
+         width="256"
+         height="256"
+         fill="#000000"
+         id="rect1" />
+      <!-- Label -->
+      <use
+         xlink:href="#label1"
+         fill="#ffffff"
+         id="use2" />
+      <use
+         xlink:href="#label2"
+         fill="#ffffff"
+         id="use3" />
+      <!-- Bottom action area -->
+      <use
+         xlink:href="#actionPanel"
+         fill="#ffffff"
+         id="use4" />
+      <!-- Cut Action text back out of the colour -->
+      <use
+         xlink:href="#action"
+         fill="#000000"
+         id="use5" />
+    </mask>
+  </defs>
+  <!-- Permanent black background -->
+  <g
+     inkscape:groupmode="layer"
+     inkscape:label="Background"
+     id="layer-background"
+     sodipodi:insensitive="true">
+    <rect
+       x="0"
+       y="0"
+       width="256"
+       height="256"
+       fill="#000000"
+       id="rect5" />
+  </g>
+  <!-- ================================================================
+       COLOUR LAYERS
+       Toggle exactly ONE of these layers for Orange / Blue / Red.
+       The mask is shared, so Label and Action never need duplication.
+       ================================================================ -->
+  <g
+     inkscape:groupmode="layer"
+     inkscape:label="Amber"
+     id="layer-amber"
+     sodipodi:insensitive="true">
+    <rect
+       x="0"
+       y="0"
+       width="256"
+       height="256"
+       fill="#ff9900"
+       mask="url(#colourMask)"
+       id="rect6"
+       sodipodi:insensitive="true" />
+  </g>
+  <g
+     inkscape:groupmode="layer"
+     inkscape:label="Dark Amber"
+     id="layer-darkamber"
+     sodipodi:insensitive="true">
+    <rect
+       x="0"
+       y="0"
+       width="256"
+       height="256"
+       fill="#7D4B00"
+       mask="url(#colourMask)"
+       id="rect6"
+       sodipodi:insensitive="true" />
+  </g>
+  <g
+     inkscape:groupmode="layer"
+     inkscape:label="Blue"
+     id="layer-blue"
+     style="display:none"
+     sodipodi:insensitive="true">
+    <rect
+       x="0"
+       y="0"
+       width="256"
+       height="256"
+       fill="#9fe6e6"
+       mask="url(#colourMask)"
+       id="rect7" />
+  </g>
+  <g
+     inkscape:groupmode="layer"
+     inkscape:label="Dark Blue"
+     id="layer-darkblue"
+     style="display:none"
+     sodipodi:insensitive="true">
+    <rect
+       x="0"
+       y="0"
+       width="256"
+       height="256"
+       fill="#466666"
+       mask="url(#colourMask)"
+       id="rect7" />
+  </g>
+  <g
+     inkscape:groupmode="layer"
+     inkscape:label="Red"
+     id="layer-red"
+     style="display:none"
+     sodipodi:insensitive="true">
+    <rect
+       x="0"
+       y="0"
+       width="256"
+       height="256"
+       fill="#ff4d4d"
+       mask="url(#colourMask)"
+       id="rect8" />
+  </g>
+  <g
+     inkscape:groupmode="layer"
+     inkscape:label="Dark Red"
+     id="layer-darkred"
+     style="display:none"
+     sodipodi:insensitive="true">
+    <rect
+       x="0"
+       y="0"
+       width="256"
+       height="256"
+       fill="#521818"
+       mask="url(#colourMask)"
+       id="rect8" />
+  </g>
+  <!--
+    Editable master text.
+    These are referenced by the shared mask, so changing the text here
+    automatically changes the coloured label / cut-out action area.
+    They are intentionally black and therefore invisible where the mask
+    is painted, except for Action which is cut out of the colour and shows
+    the permanent black background.
+  -->
+  <g
+     inkscape:groupmode="layer"
+     inkscape:label="Text (editieren)"
+     id="layer-text"
+     text-anchor="middle"
+     opacity="0"
+     sodipodi:insensitive="true">
+    <text
+       id="label1"
+       x="128"
+       y="75"
+       text-anchor="middle"
+       font-family="'Euro Caps'"
+       font-size="48"
+       letter-spacing="0"
+       font-weight="700">CARGO</text>
+    <text
+       id="label2"
+       x="128"
+       y="136"
+       text-anchor="middle"
+       font-family="'Euro Caps'"
+       font-size="48"
+       letter-spacing="0"
+       font-weight="700">BAY</text>
+    <text
+       id="action"
+       x="128"
+       y="230"
+       text-anchor="middle"
+       font-family="'Euro Caps'"
+       font-size="48"
+       letter-spacing="0"
+       font-weight="700">DROP</text>
+  </g>
+</svg>
